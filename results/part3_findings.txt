@@ -1,0 +1,28 @@
+Borough-level tree health snapshot
+---------------------------------
+In the citywide street tree data, Bronx has the highest share of trees rated Good at about 82.65 percent of its alive trees. On the other end, Manhattan has the lowest share of Good trees at around 75.86 percent. That means there is roughly a 6.79 percentage point gap in Good health between the strongest and weakest boroughs.
+
+This does not automatically prove anything about why those differences exist, but it does show differences in the recorded condition of living street trees across boroughs.
+
+Species-level patterns in tree health
+-------------------------------------
+Looking at the most common street tree species, Japanese zelkova stands out with the highest share of trees in Good health at about 86.42 percent. On the other side, Norway maple has the lowest share of Good ratings in this top-species group, at roughly 62.15 percent.
+
+These differences raise questions about how species respond to urban conditions. This comparison does not establish resilience or the effects of heat, salt, or soil compaction. Age, planting locations, and maintenance could also help explain the patterns.
+
+Street tree species richness by borough
+--------------------------------------
+Bronx: 132 recorded species labels across 80585 trees.
+Brooklyn: 132 recorded species labels across 169744 trees.
+Manhattan: 128 recorded species labels across 62427 trees.
+Queens: 132 recorded species labels across 237974 trees.
+Staten Island: 131 recorded species labels across 101442 trees.
+
+Highest richness (132): Bronx, Brooklyn, Queens.
+Lowest richness (128): Manhattan.
+
+This count uses distinct nonblank common names in the cleaned dataset. Species richness is only one part of biodiversity. It does not measure how evenly trees are distributed among species, and boroughs have different numbers of recorded trees. I would need more information to compare resilience.
+
+Further questions
+-----------------
+Together, these comparisons raise questions about environmental justice and maintenance priorities. I would want to examine neighborhood-level tree coverage and demographic information before drawing conclusions about equity.

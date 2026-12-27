@@ -1,0 +1,6 @@
+borough,good_count,fair_count,poor_count,total_alive,pct_good,pct_fair,pct_poor
+Bronx,66603,10887,3095,80585,82.65,13.51,3.84
+Brooklyn,138212,25073,6459,169744,81.42,14.77,3.81
+Manhattan,47358,11460,3609,62427,75.86,18.36,5.78
+Queens,194008,34549,9417,237974,81.52,14.52,3.96
+Staten Island,82669,14535,4238,101442,81.49,14.33,4.18
